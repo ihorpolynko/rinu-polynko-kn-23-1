@@ -1,0 +1,12 @@
+using UnityEngine;
+
+public class RotatingObstacle : MonoBehaviour
+{
+    [SerializeField] private Vector3 rotationAxis = Vector3.up;
+    [SerializeField] private float rotationSpeed = 45f;
+
+    private void Update()
+    {
+        transform.Rotate(rotationAxis.normalized, rotationSpeed * Time.deltaTime, Space.Self);
+    }
+}
